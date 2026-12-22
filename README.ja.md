@@ -4,7 +4,7 @@ AI動画の生成と延長を繰り返すと、元動画・派生候補・生成
 
 [English](README.md)
 
-![合成親動画とComfyUI標準ノードの候補を表示したHTML](docs/review.png)
+![オフライン合成デモの親区間と2候補を比較したHTML画面](docs/review.png)
 
 ## クイックスタート · 合成動画デモ
 
