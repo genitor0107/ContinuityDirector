@@ -1,0 +1,8 @@
+{
+  "director/__init__.py": "851bb5043814714030e620ab69df88447f2e4b6d3111bb60f86648080c348d2d",
+  "director/__main__.py": "5ed3cc7b22385da069ceff75ba169c98afafa4bd54877c88794b6884e142c0d1",
+  "director/inspection.py": "1bb174a5bcf8027199c0589e33599139929835c81db884b1e7fe8d66f1bb761b",
+  "director/project.py": "d74f41b9e6f3066e1ede3cdd2137caa30e15cf74f5dafd3ccc20055b9d17865c",
+  "director/storage.py": "3f73fc5f829b2f99e8b82bbea14aa7603127003d6e9e86240aa42482d2f84bad",
+  "requirements.txt": "ddedddb68e5977a1c8c267f55922050f68a3516a1acbfa4e8ef1faa6c236620e"
+}

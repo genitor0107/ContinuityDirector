@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "continuitydirector"
+version = "0.1.0"
+description = "Offline continuity review and production history for generated video"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "COPYRIGHT", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.12,<3.13"
+dependencies = ["av==19.0.2", "numpy==2.5.5", "Pillow==13.0.0"]
+
+[project.scripts]
+director = "director.__main__:main"
+
+[tool.setuptools]
+packages = ["director"]

@@ -1,0 +1,1 @@
+{"1":{"class_type":"EmptyImage","inputs":{"width":384,"height":216,"batch_size":12,"color":15383907}},"2":{"class_type":"SaveWEBM","inputs":{"images":["1",0],"filename_prefix":"continuity-demo","codec":"vp9","fps":12.0,"crf":32.0}},"3":{"class_type":"SaveImage","inputs":{"images":["1",0],"filename_prefix":"continuity-demo-image"}}}
